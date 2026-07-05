@@ -1,0 +1,14 @@
+{
+  "setups": {
+    "Setup-1 (Biyolojik)": 81,
+    "Setup-2 (ANOVA F-test)": 100,
+    "Setup-3 (LASSO)": 13
+  },
+  "best": {
+    "setup": "Setup-3 (LASSO)",
+    "model": "SVM-RBF",
+    "accuracy": 0.9242,
+    "f1": 0.9444,
+    "auc": 0.9445
+  }
+}

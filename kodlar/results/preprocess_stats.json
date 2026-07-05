@@ -1,0 +1,9 @@
+{
+  "n_samples": 198,
+  "n_genes_total": 13631,
+  "n_genes_hvg": 3000,
+  "n_er_pos": 134,
+  "n_er_neg": 64,
+  "pc1_var_pct": 13.916623303461561,
+  "pc2_var_pct": 7.90354518683224
+}

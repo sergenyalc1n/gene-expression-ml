@@ -1,0 +1,14 @@
+{
+  "n_genes_input": 1000,
+  "soft_threshold_beta": 8,
+  "scale_free_R2": 0.8140216309045518,
+  "n_modules": 4,
+  "module_sizes": {
+    "0": 193,
+    "1": 94,
+    "2": 311,
+    "3": 231,
+    "4": 171
+  },
+  "biggest_module": "M2"
+}

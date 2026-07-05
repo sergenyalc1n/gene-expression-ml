@@ -1,0 +1,21 @@
+{
+  "logfc_threshold": 1.0,
+  "padj_threshold": 0.05,
+  "n_up_regulated": 102,
+  "n_down_regulated": 68,
+  "n_total_significant": 170,
+  "top5_up": [
+    "ESR1",
+    "TFF1",
+    "SCUBE2",
+    "CA12",
+    "NAT1"
+  ],
+  "top5_down": [
+    "S100A8",
+    "FABP7",
+    "PROM1",
+    "SOX11",
+    "TMSB15A"
+  ]
+}
